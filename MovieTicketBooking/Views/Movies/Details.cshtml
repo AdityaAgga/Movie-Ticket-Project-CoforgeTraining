@@ -1,0 +1,84 @@
+﻿@model MovieTicketBooking.Models.Movie
+@{
+    ViewData["Title"] = Model.Title;
+}
+
+<div class="container my-5">
+    <div class="row">
+        <div class="col-md-4">
+            <div class="movie-poster-large">
+                <img src="@Model.ImageUrl" alt="@Model.Title" class="img-fluid rounded">
+            </div>
+        </div>
+        <div class="col-md-8">
+            <div class="movie-details">
+                <h1 class="movie-title-large">@Model.Title</h1>
+                <div class="movie-meta-large mb-4">
+                    <span class="badge bg-primary me-2">@Model.Genre</span>
+                    <span class="badge bg-secondary me-2">
+                        <i class="fas fa-clock me-1"></i>@Model.Duration min
+                    </span>
+                    <span class="badge bg-warning">
+                        <i class="fas fa-star me-1"></i>@Model.Rating
+                    </span>
+                </div>
+                <p class="movie-description-large">@Model.Description</p>
+                <p class="release-date">
+                    <strong>Release Date:</strong> @Model.ReleaseDate.ToString("MMM dd, yyyy")
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="showtimes-section mt-5">
+        <h3 class="mb-4">
+            <i class="fas fa-calendar-alt me-2"></i>Available Showtimes
+        </h3>
+
+        @if (Model.ShowTimes?.Any() == true)
+        {
+            <div class="row">
+                @foreach (var showTime in Model.ShowTimes)
+                {
+                    <div class="col-lg-6 col-md-12 mb-3">
+                        <div class="showtime-card">
+                            <div class="showtime-info">
+                                <h5 class="theater-name">
+                                    <i class="fas fa-map-marker-alt me-2"></i>@showTime.Theater.Name
+                                </h5>
+                                <p class="theater-address">@showTime.Theater.Address</p>
+                                <div class="showtime-details">
+                                    <div class="time">
+                                        <i class="fas fa-clock me-2"></i>
+                                        @showTime.StartTime.ToString("MMM dd, yyyy - hh:mm tt")
+                                    </div>
+                                    <div class="price">
+                                        <i class="fas fa-dollar-sign me-2"></i>
+                                        $@showTime.Price.ToString("F2")
+                                    </div>
+                                    <div class="seats">
+                                        <i class="fas fa-chair me-2"></i>
+                                        @showTime.AvailableSeats seats available
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="showtime-action">
+                                <a asp-controller="Booking" asp-action="Create" asp-route-showTimeId="@showTime.Id"
+                                   class="btn btn-primary btn-sm">
+                                    <i class="fas fa-ticket-alt me-2"></i>Book Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+        else
+        {
+            <div class="alert alert-info">
+                <i class="fas fa-info-circle me-2"></i>
+                No showtimes available for this movie at the moment.
+            </div>
+        }
+    </div>
+</div>

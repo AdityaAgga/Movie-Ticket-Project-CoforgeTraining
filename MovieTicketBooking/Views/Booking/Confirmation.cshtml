@@ -1,0 +1,77 @@
+﻿@model MovieTicketBooking.Models.Booking
+@{
+    ViewData["Title"] = "Booking Confirmed";
+}
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="confirmation-card">
+                <div class="confirmation-header">
+                    <i class="fas fa-check-circle"></i>
+                    <h1>Booking Confirmed!</h1>
+                    <p>Your tickets have been successfully booked</p>
+                </div>
+
+                <div class="confirmation-details">
+                    <div class="booking-reference">
+                        <h3>Booking Reference: <span class="text-primary">@Model.BookingReference</span></h3>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="detail-section">
+                                <h5><i class="fas fa-film me-2"></i>Movie Details</h5>
+                                <p><strong>Title:</strong> @Model.ShowTime.Movie.Title</p>
+                                <p><strong>Genre:</strong> @Model.ShowTime.Movie.Genre</p>
+                                <p><strong>Duration:</strong> @Model.ShowTime.Movie.Duration minutes</p>
+                            </div>
+
+                            <div class="detail-section">
+                                <h5><i class="fas fa-map-marker-alt me-2"></i>Theater Details</h5>
+                                <p><strong>Name:</strong> @Model.ShowTime.Theater.Name</p>
+                                <p><strong>Address:</strong> @Model.ShowTime.Theater.Address</p>
+                                <p><strong>Phone:</strong> @Model.ShowTime.Theater.Phone</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="detail-section">
+                                <h5><i class="fas fa-clock me-2"></i>Show Details</h5>
+                                <p><strong>Date & Time:</strong> @Model.ShowTime.StartTime.ToString("MMM dd, yyyy - hh:mm tt")</p>
+                                <p><strong>Number of Seats:</strong> @Model.NumberOfSeats</p>
+                                <p><strong>Total Amount:</strong> $@Model.TotalAmount.ToString("F2")</p>
+                            </div>
+
+                            <div class="detail-section">
+                                <h5><i class="fas fa-user me-2"></i>Customer Details</h5>
+                                <p><strong>Name:</strong> @Model.CustomerName</p>
+                                <p><strong>Email:</strong> @Model.CustomerEmail</p>
+                                <p><strong>Phone:</strong> @Model.CustomerPhone</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="confirmation-actions">
+                    <button onclick="window.print()" class="btn btn-primary me-2">
+                        <i class="fas fa-print me-2"></i>Print Ticket
+                    </button>
+                    <a asp-controller="Home" asp-action="Index" class="btn btn-secondary me-2">
+                        <i class="fas fa-home me-2"></i>Back to Home
+                    </a>
+                    <a asp-controller="Movies" asp-action="Index" class="btn btn-outline-primary">
+                        <i class="fas fa-ticket-alt me-2"></i>Book More Tickets
+                    </a>
+                </div>
+
+                <div class="important-note">
+                    <p>
+                        <strong>Important:</strong> Please arrive at the theater at least 15 minutes before the show time.
+                        Present this confirmation along with a valid ID at the ticket counter.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,366 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\data\\applictiondbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\data\\applictiondbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\views\\movies\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\views\\movies\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\views\\booking\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\views\\booking\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\models\\showtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\models\\showtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\views\\booking\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\views\\booking\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\views\\booking\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\views\\booking\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\views\\movies\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\views\\movies\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\models\\theater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\models\\theater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|c:\\users\\adity\\source\\repos\\movieticketbooking\\movieticketbooking\\migrations\\20250806104407_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EF64B8-C50F-44CF-89B1-A96C7B827537}|MovieTicketBooking\\MovieTicketBooking.csproj|solutionrelative:movieticketbooking\\migrations\\20250806104407_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "MovieTicketBooking\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAoCAAAAAAAAAAAAABAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-06T10:56:20.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ShowTime.cs",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Models\\ShowTime.cs",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\Models\\ShowTime.cs",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Models\\ShowTime.cs",
+              "RelativeToolTip": "MovieTicketBooking\\Models\\ShowTime.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T10:39:33.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\Controllers\\BookingController.cs",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "MovieTicketBooking\\Controllers\\BookingController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwFwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T11:49:36.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MovieTicketBooking\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T11:52:17.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplictionDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Data\\ApplictionDbContext.cs",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\Data\\ApplictionDbContext.cs",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Data\\ApplictionDbContext.cs",
+              "RelativeToolTip": "MovieTicketBooking\\Data\\ApplictionDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T10:42:13.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MoviesController.cs",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Controllers\\MoviesController.cs",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\Controllers\\MoviesController.cs",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Controllers\\MoviesController.cs",
+              "RelativeToolTip": "MovieTicketBooking\\Controllers\\MoviesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T11:48:24.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Views\\Movies\\Index.cshtml",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\Views\\Movies\\Index.cshtml",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Views\\Movies\\Index.cshtml",
+              "RelativeToolTip": "MovieTicketBooking\\Views\\Movies\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T11:53:34.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Views\\Booking\\Index.cshtml",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\Views\\Booking\\Index.cshtml",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Views\\Booking\\Index.cshtml",
+              "RelativeToolTip": "MovieTicketBooking\\Views\\Booking\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T13:56:10.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Program.cs",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\Program.cs",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Program.cs",
+              "RelativeToolTip": "MovieTicketBooking\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T10:43:13.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Views\\Booking\\Create.cshtml",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\Views\\Booking\\Create.cshtml",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Views\\Booking\\Create.cshtml",
+              "RelativeToolTip": "MovieTicketBooking\\Views\\Booking\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T11:54:42.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Models\\Movie.cs",
+              "RelativeToolTip": "MovieTicketBooking\\Models\\Movie.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAuwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T10:38:16.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\appsettings.json",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\appsettings.json",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\appsettings.json",
+              "RelativeToolTip": "MovieTicketBooking\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-06T10:42:45.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MovieTicketBooking\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAA8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T10:54:57.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Confirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Views\\Booking\\Confirmation.cshtml",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\Views\\Booking\\Confirmation.cshtml",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Views\\Booking\\Confirmation.cshtml",
+              "RelativeToolTip": "MovieTicketBooking\\Views\\Booking\\Confirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T11:57:24.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "MovieTicketBooking\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T11:28:34.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Models\\Booking.cs",
+              "RelativeToolTip": "MovieTicketBooking\\Models\\Booking.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T10:39:54.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Views\\Movies\\Details.cshtml",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\Views\\Movies\\Details.cshtml",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Views\\Movies\\Details.cshtml",
+              "RelativeToolTip": "MovieTicketBooking\\Views\\Movies\\Details.cshtml",
+              "ViewState": "AgIAADUAAAAAAAAAAAAcwEMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T11:54:10.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MovieTicketBooking\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T11:36:39.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "MovieTicketBooking\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAN4BAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-06T10:57:37.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20250806104407_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Migrations\\20250806104407_InitialCreate.cs",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\Migrations\\20250806104407_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Migrations\\20250806104407_InitialCreate.cs",
+              "RelativeToolTip": "MovieTicketBooking\\Migrations\\20250806104407_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T10:44:08.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Theater.cs",
+              "DocumentMoniker": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Models\\Theater.cs",
+              "RelativeDocumentMoniker": "MovieTicketBooking\\Models\\Theater.cs",
+              "ToolTip": "C:\\Users\\adity\\source\\repos\\MovieTicketBooking\\MovieTicketBooking\\Models\\Theater.cs",
+              "RelativeToolTip": "MovieTicketBooking\\Models\\Theater.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T10:39:04.779Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

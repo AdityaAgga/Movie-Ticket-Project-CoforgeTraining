@@ -1,0 +1,58 @@
+﻿@model List<MovieTicketBooking.Models.Movie>
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="hero-section">
+    <div class="hero-overlay">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8">
+                    <h1 class="hero-title">Welcome to CinemaHub</h1>
+                    <p class="hero-subtitle">Book your favorite movies with just a few clicks</p>
+                    <a asp-controller="Movies" asp-action="Index" class="btn btn-primary btn-lg mt-3">
+                        <i class="fas fa-ticket-alt me-2"></i>Book Tickets Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container my-5">
+    <div class="section-header text-center mb-5">
+        <h2>Featured Movies</h2>
+        <p class="text-muted">Discover the latest blockbusters</p>
+    </div>
+
+    <div class="row">
+        @foreach (var movie in Model)
+        {
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="@movie.ImageUrl" alt="@movie.Title" class="img-fluid">
+                        <div class="movie-overlay">
+                            <a asp-controller="Movies" asp-action="Details" asp-route-id="@movie.Id"
+                               class="btn btn-primary">
+                                <i class="fas fa-play me-2"></i>View Details
+                            </a>
+                        </div>
+                    </div>
+                    <div class="movie-info">
+                        <h5 class="movie-title">@movie.Title</h5>
+                        <div class="movie-meta">
+                            <span class="genre">
+                                <i class="fas fa-tag me-1"></i>@movie.Genre
+                            </span>
+                            <span class="rating">
+                                <i class="fas fa-star me-1"></i>@movie.Rating
+                            </span>
+                        </div>
+                        <p class="movie-description">@movie.Description?.Substring(0, Math.Min(100, movie.Description.Length))...</p>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
